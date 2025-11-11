@@ -10,7 +10,7 @@ if len(sys.argv) > 1:
 
 if temp_c < 15:
     status = "Cold"
-elif 15 <= temp_c <= 30:
+elif temp_c <= 30:
     status = "Normal"
 else:
     status = "Hot"
